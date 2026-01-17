@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "mododod",
+	"version": "${version}",
+	"name": "mododod",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/mododod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.abel.mododod.Mododod"
+		],
+		"fabric-datagen": [
+			"com.abel.mododod.ModododDataGenerator"
+		],
+		"client": [
+			"com.abel.mododod.ModododClient"
+		]
+	},
+	"mixins": [
+		"mododod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
